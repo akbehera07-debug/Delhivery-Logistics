@@ -1,0 +1,5 @@
+,MAE (min),median abs % error,within ±25%,"bias (mean pred − actual, min)"
+OSRM as-is,107.529,50.0,9.881,-107.271
+× global factor (2.00),49.099,22.892,53.672,-20.244
+× factor by route type & distance band,48.375,22.535,53.847,-21.738
+… plus source region,46.778,21.61,55.521,-19.834
