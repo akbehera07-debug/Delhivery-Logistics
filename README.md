@@ -63,8 +63,8 @@ delhivery-logistics-eda/
 ## How to run
 
 ```bash
-git clone https://github.com/<your-username>/delhivery-logistics-eda.git
-cd delhivery-logistics-eda
+git clone https://github.com/<akbehera07-debug>/delhivery-logistics.git
+cd delhivery-logistics
 pip install -r requirements.txt
 # download delhivery_data.csv into data/raw/
 jupyter notebook notebooks/01_delhivery_eda_delivery_time_analysis.ipynb
