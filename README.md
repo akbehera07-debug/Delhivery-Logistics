@@ -4,7 +4,7 @@ End-to-end exploratory analysis of Delhivery trip data to measure how far **actu
 
 **Skills:** Python (Pandas, NumPy, Seaborn) · EDA · Outlier Treatment · Feature Engineering · Statistical Analysis
 
-## Highlights
+## Work done
 
 - Cleaned **144,867 segment rows** into **26,368 route legs** and **14,817 trips** (missing hub names handled, duplicates and validity checks, implausible legs removed, ratio metric winsorised at the IQR fence).
 - Engineered `delay_min`, `delay_ratio`, `severe_delay`, effective speed, time-of-day / weekday / hour, route, corridor, state, region and distance-band features.
@@ -33,16 +33,6 @@ End-to-end exploratory analysis of Delhivery trip data to measure how far **actu
 5. **Route and region analysis:** median ratio and total excess hours, with minimum-volume thresholds.
 6. **Hold-out check:** correction factors learned on the dataset's `training` rows and evaluated on its `test` rows.
 
-## Recommendations
-
-1. Replace raw OSRM time with a calibrated estimate by route type, distance band and region.
-2. Model short urban legs (<25 km) separately, including dwell and congestion.
-3. Focus operations work on the ~20 routes that cause half of the lost hours.
-4. Plan the East and North-East with their own buffers or SLAs.
-5. Capture halt/loading durations, vehicle and weather data to explain the remaining variance.
-
-Full findings and caveats are in the notebook (section 10) and `reports/findings_and_recommendations.md`.
-
 ## Repository structure
 
 ```
@@ -59,6 +49,16 @@ delhivery-logistics-eda/
 ├── images/             # figures used in the notebook and README
 └── reports/            # findings and summary tables (routes, states, regions)
 ```
+
+## Actions to be taken
+
+1. Replace raw OSRM time with a calibrated estimate by route type, distance band and region.
+2. Model short urban legs (<25 km) separately, including dwell and congestion.
+3. Focus operations work on the ~20 routes that cause half of the lost hours.
+4. Plan the East and North-East with their own buffers or SLAs.
+5. Capture halt/loading durations, vehicle and weather data to explain the remaining variance.
+
+Full findings and caveats are in the notebook (section 10) and `reports/findings_and_recommendations.md`.
 
 ## How to run
 
