@@ -1,6 +1,9 @@
 # Raw data
 
-Place `delhivery_data.csv` here (144,867 rows × 24 columns, ~55 MB). It is not committed to the repository because of its size.
+**File:** `delhivery_data.csv` (144,867 rows × 24 columns, about 55 MB)
 
-Source: the public Delhivery logistics trip dataset (commonly distributed on Kaggle / Scaler as `delhivery_data.csv`).
-Each row is one segment of a trip; see the data dictionary at the top of the notebook.
+**Source:** Delhivery data from Kaggle.
+
+The file is not stored in this repository because of its size. To reproduce the analysis, download it from Kaggle and save it in this folder (`data/raw/`) before running the notebook.
+
+Each row is one segment of a trip. The column definitions are in the data dictionary at the top of the notebook.
