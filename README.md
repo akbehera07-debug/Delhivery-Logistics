@@ -36,7 +36,7 @@ End-to-end exploratory analysis of Delhivery trip data to measure how far **actu
 ## Repository structure
 
 ```
-delhivery-logistics-/
+delhivery-logistics/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
