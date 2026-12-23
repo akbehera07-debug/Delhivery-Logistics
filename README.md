@@ -63,7 +63,7 @@ Full findings and caveats are in the notebook (section 10) and `reports/findings
 ## How to run
 
 ```bash
-git clone https://github.com/<akbehera07-debug>/delhivery-logistics.git
+git clone https://github.com/akbehera07-debug/delhivery-logistics.git
 cd delhivery-logistics
 pip install -r requirements.txt
 # download delhivery_data.csv into data/raw/
